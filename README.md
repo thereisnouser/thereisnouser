@@ -10,7 +10,7 @@ python · ml · nlp · game-dev
 ---
 
 <details open>
-<summary>🎮 <b>game-dev/</b>&ensp;<sup><sub>15</sub></sup></summary>
+<summary>🎮 <b>game-dev/</b>&ensp;<sup><sub>16</sub></sup></summary>
 
 <br>
 
@@ -36,8 +36,9 @@ python · ml · nlp · game-dev
 
 </details>
 <details>
-<summary>🧟 <b>killing-floor-2/</b>&ensp;<sup><sub>1</sub></sup></summary>
+<summary>🧟 <b>killing-floor-2/</b>&ensp;<sup><sub>2</sub></sup></summary>
 
+&emsp;├── [kf2-trader-anywhere](https://github.com/thereisnouser/kf2-trader-anywhere) — Killing Floor 2 remote trader access mod  
 &emsp;└── [kf2-wave-gore-cleanup](https://github.com/thereisnouser/kf2-wave-gore-cleanup) — Killing Floor 2 wave gore cleanup mod
 
 </details>
