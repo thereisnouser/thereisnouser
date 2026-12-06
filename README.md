@@ -43,6 +43,12 @@ python · ml · nlp · game-dev
 
 </details>
 <details>
+<summary>🍺 <b>deep-rock-galactic/</b>&ensp;<sup><sub>1</sub></sup></summary>
+
+&emsp;└── [drg-visible-inker](https://github.com/thereisnouser/drg-visible-inker) — Deep Rock Galactic Inker visibility enhancement mod  
+
+</details>
+<details>
 <summary>🔧 <b>scrap-mechanic/</b>&ensp;<sup><sub>1</sub></sup></summary>
 
 &emsp;└── [sm-atlas](https://github.com/thereisnouser/sm-atlas) — Scrap Mechanic save explorer
