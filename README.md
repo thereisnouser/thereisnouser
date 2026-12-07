@@ -10,7 +10,7 @@ python · ml · nlp · game-dev
 ---
 
 <details open>
-<summary>🎮 <b>game-dev/</b>&ensp;<sup><sub>16</sub></sup></summary>
+<summary>🎮 <b>game-dev/</b>&ensp;<sup><sub>17</sub></sup></summary>
 
 <br>
 
